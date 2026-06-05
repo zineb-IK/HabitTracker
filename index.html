@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>DailyWins</h1>
+    <p class="subtitle">Organise tes habitudes avec style</p>
+
+    <div class="card">
+        <div class="week" id="week"></div>
+
+        <div class="date-choice">
+            <label>Choisir une date :</label>
+            <input type="date" id="dateInput">
+            <button onclick="goToday()">Aujourd'hui</button>
+            <button onclick="resetDay()">Reset du jour</button>
+        </div>
+
+        <h3 id="selectedDate"></h3>
+    </div>
+
+    <div class="card">
+        <h2>Ajouter une habitude</h2>
+
+        <div class="form">
+            <input type="text" id="habitName" placeholder="Nom de l'habitude">
+            <input type="number" id="habitGoal" placeholder="Objectif ex: 8">
+            <input type="text" id="habitUnit" placeholder="Unité ex: verres, min">
+            <select id="habitType">
+                <option value="count">Compteur</option>
+                <option value="check">À cocher</option>
+            </select>
+            <button onclick="addHabit()">Ajouter</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="title-row">
+            <h2>Mes habitudes</h2>
+            <span id="progress">0%</span>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+        <div id="habitList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
